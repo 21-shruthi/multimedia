@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multimedia Webpage</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(120deg, #89f7fe, #e0c3fc);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            max-width: 800px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px gray;
+        }
+
+        h1 {
+            text-align: center;
+            color: #6a11cb;
+        }
+
+        h2 {
+            color: #ff4b7d;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+        }
+
+        th {
+            background: #6a11cb;
+            color: white;
+            padding: 12px;
+        }
+
+        td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) {
+            background: #eee5ff;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        audio {
+            width: 100%;
+        }
+
+        .section {
+            background: #f8f4ff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>My Multimedia Webpage</h1>
+
+    <!-- TABLE SECTION -->
+    <div class="section">
+
+        <h2>Student Details</h2>
+
+        <table>
+            <tr>
+                <th>Roll No</th>
+                <th>Name</th>
+                <th>Department</th>
+            </tr>
+
+            <tr>
+                <td>101</td>
+                <td>Arun</td>
+                <td>CSE</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Priya</td>
+                <td>IT</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Ravi</td>
+                <td>CSBS</td>
+            </tr>
+        </table>
+
+    </div>
+
+
+    <!-- VIDEO SECTION -->
+    <div class="section">
+
+        <h2>My Video</h2>
+
+        <video controls>
+            <source src="sample-video.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+
+    </div>
+
+
+    <!-- AUDIO SECTION -->
+    <div class="section">
+
+        <h2>My Audio</h2>
+
+        <audio controls>
+            <source src="sample-audio.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+    </div>
+
+</div>
+
+</body>
+</html>
